@@ -1,0 +1,12 @@
+[26-Jun-2025 05:59:42 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at D:\xampp\htdocs\TSS\pages\admin\header.php:12) in D:\xampp\htdocs\TSS\pages\admin\userReport.php on line 324
+[26-Jun-2025 05:59:42 Europe/Berlin] PHP Warning:  require_once(D:\xampp\htdocs\TSS\pages\admin/../service/ReportService.php): Failed to open stream: No such file or directory in D:\xampp\htdocs\TSS\pages\admin\userReport.php on line 326
+[26-Jun-2025 05:59:42 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'D:\xampp\htdocs\TSS\pages\admin/../service/ReportService.php' (include_path='D:\xampp\php\PEAR') in D:\xampp\htdocs\TSS\pages\admin\userReport.php:326
+Stack trace:
+#0 {main}
+  thrown in D:\xampp\htdocs\TSS\pages\admin\userReport.php on line 326
+[26-Jun-2025 06:00:34 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at D:\xampp\htdocs\TSS\pages\admin\header.php:12) in D:\xampp\htdocs\TSS\pages\admin\userReport.php on line 324
+[26-Jun-2025 06:00:34 Europe/Berlin] PHP Warning:  require_once(D:\xampp\htdocs\TSS\pages\admin/../service/ReportService.php): Failed to open stream: No such file or directory in D:\xampp\htdocs\TSS\pages\admin\userReport.php on line 326
+[26-Jun-2025 06:00:34 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'D:\xampp\htdocs\TSS\pages\admin/../service/ReportService.php' (include_path='D:\xampp\php\PEAR') in D:\xampp\htdocs\TSS\pages\admin\userReport.php:326
+Stack trace:
+#0 {main}
+  thrown in D:\xampp\htdocs\TSS\pages\admin\userReport.php on line 326

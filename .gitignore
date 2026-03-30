@@ -1,0 +1,22 @@
+/vendor/
+# Ignore node modules
+node_modules/
+.env
+composer.json
+composer.lock
+/.idea/.gitignore
+.env
+.env
+/dist/img/avatars/
+/dist/img/plans/
+/dist/img/safety_sheets/
+/uploads/
+operations/errors.log
+dist/img/certificates/686362003bf00-IOT Architecture.jpg
+dist/img/certificates/686361c85ab32-IOT Architecture.jpg
+.idea/dataSources.xml
+operations/errors.log
+.env
+.idea/dataSources.xml
+operations/errors.log
+.env

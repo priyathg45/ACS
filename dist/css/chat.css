@@ -1,0 +1,118 @@
+
+    /* General card styling */
+.card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+#chatGroupsList .text-body div:first-child {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Unread message indicator */
+.unread-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: var(--tblr-primary);
+    border-radius: 50%;
+    margin-left: 8px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Pulse animation for new messages */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.3);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Ensure the indicator integrates with the nav-link */
+#chatGroupsList .nav-link {
+    position: relative;
+}
+
+#chatGroupsList .nav-link .unread-indicator {
+    vertical-align: middle;
+}
+
+/* Search input */
+.card-header .input-icon .form-control {
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    transition: border-color 0.2s ease;
+}
+
+
+/* Chat message area */
+
+
+.chat-bubble:hover {
+    transform: translateY(-2px);
+}
+
+.chat-image-wrapper img {
+    transition: opacity 0.2s ease;
+}
+
+.chat-image-wrapper img:hover {
+    opacity: 0.9;
+}
+
+/* Input group */
+.card-footer .input-group {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.card-footer .form-control {
+    border: none;
+    padding: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.card-footer .link-secondary {
+    transition: color 0.2s ease;
+}
+
+.card-footer .btn-primary {
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.card-footer .btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.card-footer .btn-primary:disabled {
+    opacity: 0.6;
+    transform: none;
+}
+
+
+#locationPreview {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.card-footer .btn-danger {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+.scrollable::-webkit-scrollbar-track {
+    background: transparent;
+}
